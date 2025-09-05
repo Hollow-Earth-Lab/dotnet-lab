@@ -1,0 +1,14 @@
+C:\GitHub\dotnet-lab\HelloDotNet\bin\Debug\net8.0\HelloDotNet.exe
+C:\GitHub\dotnet-lab\HelloDotNet\bin\Debug\net8.0\HelloDotNet.deps.json
+C:\GitHub\dotnet-lab\HelloDotNet\bin\Debug\net8.0\HelloDotNet.runtimeconfig.json
+C:\GitHub\dotnet-lab\HelloDotNet\bin\Debug\net8.0\HelloDotNet.dll
+C:\GitHub\dotnet-lab\HelloDotNet\bin\Debug\net8.0\HelloDotNet.pdb
+C:\GitHub\dotnet-lab\HelloDotNet\obj\Debug\net8.0\HelloDotNet.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitHub\dotnet-lab\HelloDotNet\obj\Debug\net8.0\HelloDotNet.AssemblyInfoInputs.cache
+C:\GitHub\dotnet-lab\HelloDotNet\obj\Debug\net8.0\HelloDotNet.AssemblyInfo.cs
+C:\GitHub\dotnet-lab\HelloDotNet\obj\Debug\net8.0\HelloDotNet.csproj.CoreCompileInputs.cache
+C:\GitHub\dotnet-lab\HelloDotNet\obj\Debug\net8.0\HelloDotNet.dll
+C:\GitHub\dotnet-lab\HelloDotNet\obj\Debug\net8.0\refint\HelloDotNet.dll
+C:\GitHub\dotnet-lab\HelloDotNet\obj\Debug\net8.0\HelloDotNet.pdb
+C:\GitHub\dotnet-lab\HelloDotNet\obj\Debug\net8.0\HelloDotNet.genruntimeconfig.cache
+C:\GitHub\dotnet-lab\HelloDotNet\obj\Debug\net8.0\ref\HelloDotNet.dll
