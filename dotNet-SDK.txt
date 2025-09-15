@@ -1,0 +1,12 @@
+C:\GitHub\Hollow-Earth-Lab\dotnet-lab>dotnet --list-sdks
+8.0.414 [C:\Program Files\dotnet\sdk]
+
+C:\GitHub\Hollow-Earth-Lab\dotnet-lab>dotnet --list-runtimes
+Microsoft.AspNetCore.App 8.0.20 [C:\Program Files\dotnet\shared\Microsoft.AspNetCore.App]
+ASP.NET Core — это современная кроссплатформенная технология для создания веб-приложений, API, сервисов и даже веб-сайтов на C#.
+
+Microsoft.NETCore.App 8.0.20 [C:\Program Files\dotnet\shared\Microsoft.NETCore.App]
+Microsoft.NETCore.App — это основной runtime пакет для приложений на .NET Core и .NET (начиная с .NET 5, 6, 7, 8).
+
+Microsoft.WindowsDesktop.App 8.0.20 [C:\Program Files\dotnet\shared\Microsoft.WindowsDesktop.App]
+Microsoft.WindowsDesktop.App — это runtime-пакет для запуска настольных приложений на .NET, созданных с помощью технологий Windows Forms и WPF (Windows Presentation Foundation).
